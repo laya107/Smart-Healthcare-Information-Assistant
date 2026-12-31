@@ -221,3 +221,37 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and API keys
+.env
+kaggle.json
+
+# Dataset files
+dataset/*
+!dataset/dataset_instructions.md
+*.dcm
+*.zip
+
+# Trained model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Vector database
+faiss_index/
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
