@@ -279,3 +279,9 @@ dataset/*.csv
 # Python cache
 __pycache__/
 *.pyc
+
+# Downloaded healthcare documents
+rag/knowledge_base/
+
+# Generated FAISS vector database
+rag/vector_store/
