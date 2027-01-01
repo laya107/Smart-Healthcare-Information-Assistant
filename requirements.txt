@@ -21,3 +21,4 @@ python-dotenv
 requests
 beautifulsoup4
 langchain-text-splitters
+sentencepiece
