@@ -1,3 +1,4 @@
+from utils.prediction import load_trained_model, predict_image
 import streamlit as st
 import tempfile
 import pandas as pd
@@ -18,14 +19,15 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+@st.cache_resource(max_entries=1)
+def get_trained_model(model_name):
+    return load_trained_model(model_name)
+
+
 @st.cache_resource
 def get_healthcare_chatbot():
-
     from rag.chatbot import HealthcareChatbot
-
     return HealthcareChatbot()
-
-st.sidebar.title("🏥 Smart Healthcare")
 
 page = st.sidebar.radio(
     "Navigation",
