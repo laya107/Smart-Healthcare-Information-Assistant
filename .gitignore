@@ -286,3 +286,5 @@ rag/knowledge_base/
 # Generated FAISS vector database
 rag/vector_store/
 assets/sample_images/
+# Temporary image transfer file
+assets/sample_images_base64.txt
